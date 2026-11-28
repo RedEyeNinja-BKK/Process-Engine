@@ -1,5 +1,8 @@
 # Process Engine
 
+> [!CAUTION]
+> **RETIRED EXPERIMENT — 2026-11-29.** This project is no longer an active or supported component of the Agent Stack. Access, cloning, indexing, execution, deployment, reuse and further development by agents are denied by default and require fresh, explicit owner authorization for the repository and scope. Existing copies and artifacts are subject to the same policy. The documentation below is preserved for historical reference only; all earlier claims of active, supported or sanctioned status are superseded. Do not treat it as current operational guidance.
+
 **Turn your working knowledge, examples, and operating requirements into a Turnstone-native agent package — persona, project, skills, templates — through a gated pipeline with your sign-off at every step.**
 
 Process Engine is a persona-and-skills generator for Turnstone: tell it what you want, share what you have, and it produces a complete Turnstone package through a gated pipeline. The engine runs on prompts. Turnstone provides the native governance surfaces Process Engine uses for persistent context and advisory evidence; operator approval remains the final authority at the defined gates.
